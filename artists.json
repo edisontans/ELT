@@ -1,0 +1,324 @@
+{
+    "release-group-offset": 0,
+    "release-group-count": 388,
+    "release-groups": [
+        {
+            "secondary-types": [
+                "Live"
+            ],
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "id": "0ef22186-e92d-4f03-9b05-500fa2d581ad",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "title": "27 5 94: The Astoria London Live",
+            "first-release-date": "1995-03-13",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+        },
+        {
+            "title": "MINIDISCS [HACKED]",
+            "first-release-date": "2019-06-05",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [
+                "Compilation",
+                "Demo"
+            ],
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+                "81598169-0d6c-3bce-b4be-866fa658eda3"
+            ],
+            "id": "1af3fda4-4281-4ed9-ba38-389ed83d9ab2",
+            "disambiguation": "",
+            "primary-type": "Album"
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "The Interview",
+            "first-release-date": "2010-08-23",
+            "secondary-type-ids": [
+                "12af3f5e-ce2a-3941-8b93-d482884031e5"
+            ],
+            "id": "270ff9af-bcfb-402c-8e6b-d1372a1e8824",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "secondary-types": [
+                "Interview"
+            ]
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "5 Album Set",
+            "first-release-date": "2012-10-12",
+            "id": "30f765ef-d7f0-4cce-8a3b-d6e1069f1dda",
+            "disambiguation": "Pablo Honey / The Bends / OK Computer / Kid A / Amnesiac",
+            "primary-type": "Album",
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ],
+            "secondary-types": [
+                "Compilation"
+            ]
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "first-release-date": "1997-06-28",
+            "title": "1997-06-28: Glastonbury Festival of Contemporary Performing Arts",
+            "primary-type": "Album",
+            "id": "441803f3-eb4d-3847-93cf-ab473cf0b8ec",
+            "disambiguation": "",
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "secondary-types": [
+                "Live"
+            ]
+        },
+        {
+            "secondary-types": [],
+            "secondary-type-ids": [],
+            "id": "5c14fd50-a2f1-3672-9537-b0dad91bea2f",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "title": "Hail to the Thief",
+            "first-release-date": "2003-05-26",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+        },
+        {
+            "first-release-date": "2022-01-21",
+            "title": "2008-08-01: Lollapalooza, Chicago, IL",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [
+                "Live"
+            ],
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "primary-type": "Album",
+            "disambiguation": "",
+            "id": "69553ea8-c62c-4e2a-a878-d85276c45215"
+        },
+        {
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "disambiguation": "",
+            "id": "6ac50c71-cfbf-4f6d-acb0-84af1462aae3",
+            "primary-type": "Album",
+            "secondary-types": [
+                "Live"
+            ],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "1995-06-01: PASTE.COM Presents: Radiohead Live at Tramps: New York, NY, USA",
+            "first-release-date": "2013-06-21"
+        },
+        {
+            "title": "In Rainbows",
+            "first-release-date": "2007-10-10",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [],
+            "id": "6e335887-60ba-38f0-95af-fae7774336bf",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "secondary-type-ids": []
+        },
+        {
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "primary-type": "Album",
+            "id": "6e78d500-67be-44e3-9aa5-e4d366e29f61",
+            "disambiguation": "",
+            "secondary-types": [
+                "Live"
+            ],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "first-release-date": "2020-01",
+            "title": "2016\u201005\u201027: Roundhouse, London, UK"
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "KID A MNESIA",
+            "first-release-date": "2021-11-05",
+            "id": "6f25f9fb-e9e3-4c0d-8904-ecb8b46cd8aa",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ],
+            "secondary-types": [
+                "Compilation"
+            ]
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "The Best Of",
+            "first-release-date": "2008-05-28",
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ],
+            "disambiguation": "",
+            "id": "80975c59-4094-30d5-bb58-365e8b061274",
+            "primary-type": "Album",
+            "secondary-types": [
+                "Compilation"
+            ]
+        },
+        {
+            "secondary-type-ids": [],
+            "id": "899b6d09-807e-4c18-a6d4-3642e00d6a3d",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "secondary-types": [],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "The King of Limbs",
+            "first-release-date": "2011-02-18"
+        },
+        {
+            "primary-type": "Album",
+            "id": "b1392450-e666-3926-a536-22c65f834433",
+            "disambiguation": "",
+            "secondary-type-ids": [],
+            "secondary-types": [],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "first-release-date": "1997-05-21",
+            "title": "OK Computer"
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Album Box Set",
+            "first-release-date": "2007-12-10",
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ],
+            "disambiguation": "",
+            "id": "b7db08f4-835a-4a69-970b-5321e6305032",
+            "primary-type": "Album",
+            "secondary-types": [
+                "Compilation"
+            ]
+        },
+        {
+            "title": "The Bends",
+            "first-release-date": "1994-11-29",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [],
+            "id": "b8048f24-c026-3398-b23a-b5e50716cbc7",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "secondary-type-ids": []
+        },
+        {
+            "title": "1997\u201007\u201004: Eurock\u00e9ennes Festival, Belfort, France",
+            "first-release-date": "2020-07-02",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [
+                "Live"
+            ],
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "disambiguation": "",
+            "id": "b9e65b67-32e2-45ac-9e6b-cad36c248c14",
+            "primary-type": "Album"
+        },
+        {
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "first-release-date": "2016-05-08",
+            "title": "A Moon Shaped Pool",
+            "secondary-type-ids": [],
+            "primary-type": "Album",
+            "disambiguation": "",
+            "id": "bbce0087-d386-4246-a51d-dbcdfdbe8fb2",
+            "secondary-types": []
+        },
+        {
+            "first-release-date": "2001-05-30",
+            "title": "Amnesiac",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [],
+            "primary-type": "Album",
+            "disambiguation": "",
+            "id": "bca9280e-28b4-327f-8fe0-fd918579e486",
+            "secondary-type-ids": []
+        },
+        {
+            "secondary-type-ids": [],
+            "id": "cd76f76b-ff15-3784-a71d-4da3078a6851",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "secondary-types": [],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Pablo Honey",
+            "first-release-date": "1993-02-22"
+        },
+        {
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "primary-type": "Album",
+            "id": "d2f48ef0-9a77-42bc-95af-89dd0c8452b4",
+            "disambiguation": "",
+            "secondary-types": [
+                "Live"
+            ],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "first-release-date": "2008-06-24",
+            "title": "In Rainbows: From the Basement"
+        },
+        {
+            "secondary-types": [
+                "Compilation"
+            ],
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ],
+            "id": "d8dd81ab-d840-4663-8da3-d8c27c2eaf91",
+            "disambiguation": "",
+            "primary-type": "Album",
+            "title": "Radiohead Box",
+            "first-release-date": "2008-01-01",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+        },
+        {
+            "disambiguation": "",
+            "id": "e404b349-7cef-398f-ac5e-ce06737341d1",
+            "primary-type": "Album",
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "secondary-types": [
+                "Live"
+            ],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "I Might Be Wrong: Live Recordings",
+            "first-release-date": "2001-11-07"
+        },
+        {
+            "primary-type": "Album",
+            "id": "e75c0549-ad55-39e3-8025-c72c5d4a3c5d",
+            "disambiguation": "",
+            "secondary-type-ids": [],
+            "secondary-types": [],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "first-release-date": "2000-08-03",
+            "title": "Kid A"
+        },
+        {
+            "first-release-date": "2011-09-21",
+            "title": "TKOL RMX 1 2 3 4 5 6 7",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [
+                "Compilation",
+                "Remix"
+            ],
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+                "0c60f497-ff81-3818-befd-abfc84a4858b"
+            ],
+            "primary-type": "Album",
+            "disambiguation": "",
+            "id": "f1b5c8a1-a597-40c5-b244-f3c0f34f83ee"
+        }
+    ]
+}
