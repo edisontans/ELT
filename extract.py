@@ -8,8 +8,10 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-contact = os.getenv("MUSICBRAINZ_CONTACT")
+# my contact in a hidden file
+contact = os.getenv("MUSICBRAINZ_CONTACT") 
 
+# starting api
 url = "https://musicbrainz.org/ws/2/artist"
 
 # info im giving to the api
@@ -22,8 +24,10 @@ offset = 0 # updater
 
 # basic params
 params = {
-    "query": "Radiohead",
+    "query": "LCD Soundsystem",
     "fmt": "json"
+    # limit?
+    # offset?
 }
 
 # a counter for number of tries to api call + delay between those calls
@@ -49,6 +53,9 @@ while True:
             raise
         
 data = response.json()
+
+with open("artists.json", "w") as file:
+    json.dump(data, file, indent=4)
 
 artists = data.get("artists", [])
 
@@ -90,10 +97,17 @@ while True:
 
 data = response.json()
 
-with open("artists.json", "w") as file:
+with open("release-groups.json", "w") as file:
     json.dump(data, file, indent=4)
 
 release_groups = data.get("release-groups", [])
+albums_id = []
 
 for release_group in release_groups:
-    print(release_group.get("title"))
+    if (len(release_group.get("secondary-types")) == 0):
+     print(release_group.get("title"))
+     albums_id.append(release_group.get("id"))
+
+print(albums_id)
+
+

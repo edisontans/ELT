@@ -1,1 +1,2 @@
-Test, Hello, Hello
+Developing a Python-based ELT pipeline ingesting artist, album, and release metadata from the MusicBrainz REST API into PostgreSQL, with retry handling and repeatable loading.
+Built and tested dbt transformation models to organize raw JSON into relational datasets supporting discography and release-history analysis.

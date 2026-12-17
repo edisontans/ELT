@@ -1,324 +1,809 @@
 {
-    "release-group-offset": 0,
-    "release-group-count": 388,
-    "release-groups": [
+    "created": "2026-12-17T07:58:58.851Z",
+    "count": 390,
+    "offset": 0,
+    "artists": [
         {
-            "secondary-types": [
-                "Live"
+            "id": "2aaf7396-6ab8-40f3-9776-a41c42c8e26b",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 100,
+            "name": "LCD Soundsystem",
+            "sort-name": "LCD Soundsystem",
+            "country": "US",
+            "area": {
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "United States",
+                "sort-name": "United States",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "begin-area": {
+                "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "New York",
+                "sort-name": "New York",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "isnis": [
+                "0000000107245674"
             ],
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            "life-span": {
+                "begin": "2001",
+                "ended": null
+            },
+            "aliases": [
+                {
+                    "sort-name": "LCD sound system",
+                    "name": "LCD sound system",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                }
             ],
-            "id": "0ef22186-e92d-4f03-9b05-500fa2d581ad",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "title": "27 5 94: The Astoria London Live",
-            "first-release-date": "1995-03-13",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
-        },
-        {
-            "title": "MINIDISCS [HACKED]",
-            "first-release-date": "2019-06-05",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [
-                "Compilation",
-                "Demo"
-            ],
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
-                "81598169-0d6c-3bce-b4be-866fa658eda3"
-            ],
-            "id": "1af3fda4-4281-4ed9-ba38-389ed83d9ab2",
-            "disambiguation": "",
-            "primary-type": "Album"
-        },
-        {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "The Interview",
-            "first-release-date": "2010-08-23",
-            "secondary-type-ids": [
-                "12af3f5e-ce2a-3941-8b93-d482884031e5"
-            ],
-            "id": "270ff9af-bcfb-402c-8e6b-d1372a1e8824",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "secondary-types": [
-                "Interview"
+            "tags": [
+                {
+                    "count": 9,
+                    "name": "electronic"
+                },
+                {
+                    "count": 1,
+                    "name": "pop"
+                },
+                {
+                    "count": 1,
+                    "name": "dance"
+                },
+                {
+                    "count": -1,
+                    "name": "american"
+                },
+                {
+                    "count": 1,
+                    "name": "punk rock"
+                },
+                {
+                    "count": 3,
+                    "name": "new wave"
+                },
+                {
+                    "count": 1,
+                    "name": "electro"
+                },
+                {
+                    "count": -1,
+                    "name": "usa"
+                },
+                {
+                    "count": 2,
+                    "name": "indie rock"
+                },
+                {
+                    "count": 1,
+                    "name": "electronica"
+                },
+                {
+                    "count": 0,
+                    "name": "synth-pop"
+                },
+                {
+                    "count": -1,
+                    "name": "am\u00e9ricain"
+                },
+                {
+                    "count": 2,
+                    "name": "post-punk revival"
+                },
+                {
+                    "count": 4,
+                    "name": "alternative dance"
+                },
+                {
+                    "count": 10,
+                    "name": "dance-punk"
+                },
+                {
+                    "count": 1,
+                    "name": "indietronica"
+                },
+                {
+                    "count": -1,
+                    "name": "dance and electronica"
+                },
+                {
+                    "count": 0,
+                    "name": "indie electronic"
+                },
+                {
+                    "count": 0,
+                    "name": "christmas music"
+                },
+                {
+                    "count": 1,
+                    "name": "synth punk"
+                },
+                {
+                    "count": 0,
+                    "name": "mutant disco"
+                },
+                {
+                    "count": -1,
+                    "name": "london sessions"
+                }
             ]
         },
         {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "5 Album Set",
-            "first-release-date": "2012-10-12",
-            "id": "30f765ef-d7f0-4cce-8a3b-d6e1069f1dda",
-            "disambiguation": "Pablo Honey / The Bends / OK Computer / Kid A / Amnesiac",
-            "primary-type": "Album",
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            "id": "6eb6ae88-0ec1-4f8f-8fc0-8a7df30cc4d9",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 57,
+            "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+            "name": "Nancy Whang",
+            "sort-name": "Whang, Nancy",
+            "gender": "female",
+            "country": "US",
+            "area": {
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "United States",
+                "sort-name": "United States",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "begin-area": {
+                "id": "2b748d6e-bc1c-4434-9f7b-ecd6332bc557",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Portland",
+                "sort-name": "Portland",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "LCD Soundsystem",
+            "isnis": [
+                "000000040676620X"
             ],
-            "secondary-types": [
-                "Compilation"
+            "life-span": {
+                "begin": "1977",
+                "ended": null
+            },
+            "aliases": [
+                {
+                    "sort-name": "Wang, Nancy",
+                    "name": "Nancy Wang",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                }
             ]
         },
         {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "first-release-date": "1997-06-28",
-            "title": "1997-06-28: Glastonbury Festival of Contemporary Performing Arts",
-            "primary-type": "Album",
-            "id": "441803f3-eb4d-3847-93cf-ab473cf0b8ec",
-            "disambiguation": "",
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 53,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "James Murphy",
+            "sort-name": "Murphy, James",
+            "gender": "male",
+            "country": "US",
+            "area": {
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "United States",
+                "sort-name": "United States",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "begin-area": {
+                "id": "c639f030-4262-4189-b87a-9cf2c0ac5371",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Princeton Junction",
+                "sort-name": "Princeton Junction",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "DFA, LCD Soundsystem",
+            "ipis": [
+                "00458340938"
             ],
-            "secondary-types": [
-                "Live"
+            "isnis": [
+                "0000000121389279"
+            ],
+            "life-span": {
+                "begin": "1970-02-04",
+                "ended": null
+            },
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "electronic"
+                },
+                {
+                    "count": 1,
+                    "name": "pop"
+                },
+                {
+                    "count": 1,
+                    "name": "house"
+                },
+                {
+                    "count": 1,
+                    "name": "punk rock"
+                },
+                {
+                    "count": 1,
+                    "name": "indie rock"
+                },
+                {
+                    "count": 1,
+                    "name": "electronica"
+                },
+                {
+                    "count": 1,
+                    "name": "disco"
+                },
+                {
+                    "count": 1,
+                    "name": "post-punk revival"
+                },
+                {
+                    "count": 1,
+                    "name": "alternative dance"
+                },
+                {
+                    "count": 1,
+                    "name": "noise rock"
+                },
+                {
+                    "count": 2,
+                    "name": "dance-punk"
+                },
+                {
+                    "count": 1,
+                    "name": "club"
+                },
+                {
+                    "count": 1,
+                    "name": "left-field house"
+                },
+                {
+                    "count": 1,
+                    "name": "alternative/indie rock"
+                }
             ]
         },
         {
-            "secondary-types": [],
-            "secondary-type-ids": [],
-            "id": "5c14fd50-a2f1-3672-9537-b0dad91bea2f",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "title": "Hail to the Thief",
-            "first-release-date": "2003-05-26",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+            "id": "21fff058-841c-47f7-aaea-5565b43ede48",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 51,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Brian Graf",
+            "sort-name": "Graf, Brian",
+            "gender": "male",
+            "country": "US",
+            "area": {
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "United States",
+                "sort-name": "United States",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "LCD Soundsystem manager",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "first-release-date": "2022-01-21",
-            "title": "2008-08-01: Lollapalooza, Chicago, IL",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [
-                "Live"
-            ],
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
-            ],
-            "primary-type": "Album",
-            "disambiguation": "",
-            "id": "69553ea8-c62c-4e2a-a878-d85276c45215"
+            "id": "c8590dfb-012d-41e5-9b74-b0fcb2280211",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 50,
+            "name": "TalkPeck Soundsystem",
+            "sort-name": "TalkPeck Soundsystem",
+            "disambiguation": "Talking Heads/Vulpeck/LCD Soundsystem Tribute Act",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
-            ],
-            "disambiguation": "",
-            "id": "6ac50c71-cfbf-4f6d-acb0-84af1462aae3",
-            "primary-type": "Album",
-            "secondary-types": [
-                "Live"
-            ],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "1995-06-01: PASTE.COM Presents: Radiohead Live at Tramps: New York, NY, USA",
-            "first-release-date": "2013-06-21"
-        },
-        {
-            "title": "In Rainbows",
-            "first-release-date": "2007-10-10",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [],
-            "id": "6e335887-60ba-38f0-95af-fae7774336bf",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "secondary-type-ids": []
-        },
-        {
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
-            ],
-            "primary-type": "Album",
-            "id": "6e78d500-67be-44e3-9aa5-e4d366e29f61",
-            "disambiguation": "",
-            "secondary-types": [
-                "Live"
-            ],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "first-release-date": "2020-01",
-            "title": "2016\u201005\u201027: Roundhouse, London, UK"
-        },
-        {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "KID A MNESIA",
-            "first-release-date": "2021-11-05",
-            "id": "6f25f9fb-e9e3-4c0d-8904-ecb8b46cd8aa",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
-            ],
-            "secondary-types": [
-                "Compilation"
+            "id": "75d0be9a-89c4-48d1-9165-5102e39ed9ad",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 43,
+            "name": "LCD",
+            "sort-name": "LCD",
+            "country": "SE",
+            "area": {
+                "id": "23d10872-f5ae-3f0c-bf55-332788a16ecb",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "Sweden",
+                "sort-name": "Sweden",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "Swedish band",
+            "life-span": {
+                "ended": null
+            },
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "synth-pop"
+                }
             ]
         },
         {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "The Best Of",
-            "first-release-date": "2008-05-28",
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            "id": "d99a784b-2480-4358-856d-3890d2af9c68",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 43,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "LCD",
+            "sort-name": "LCD",
+            "gender": "male",
+            "country": "GB",
+            "area": {
+                "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "United Kingdom",
+                "sort-name": "United Kingdom",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "project of David K. released Zorba\u2019s Dance",
+            "life-span": {
+                "ended": null
+            }
+        },
+        {
+            "id": "53d9786b-9aef-4f0e-9665-77059c80e8e0",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 42,
+            "name": "LCD",
+            "sort-name": "LCD",
+            "disambiguation": "Alex Silvi/Alien Signal",
+            "life-span": {
+                "ended": null
+            },
+            "aliases": [
+                {
+                    "sort-name": "LCD (Italy)",
+                    "name": "LCD (Italy)",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                }
             ],
-            "disambiguation": "",
-            "id": "80975c59-4094-30d5-bb58-365e8b061274",
-            "primary-type": "Album",
-            "secondary-types": [
-                "Compilation"
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "n2"
+                }
             ]
         },
         {
-            "secondary-type-ids": [],
-            "id": "899b6d09-807e-4c18-a6d4-3642e00d6a3d",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "secondary-types": [],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "The King of Limbs",
-            "first-release-date": "2011-02-18"
-        },
-        {
-            "primary-type": "Album",
-            "id": "b1392450-e666-3926-a536-22c65f834433",
-            "disambiguation": "",
-            "secondary-type-ids": [],
-            "secondary-types": [],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "first-release-date": "1997-05-21",
-            "title": "OK Computer"
-        },
-        {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "Album Box Set",
-            "first-release-date": "2007-12-10",
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
-            ],
-            "disambiguation": "",
-            "id": "b7db08f4-835a-4a69-970b-5321e6305032",
-            "primary-type": "Album",
-            "secondary-types": [
-                "Compilation"
+            "id": "d81301be-40c4-4dca-ae7d-eefad8921ca3",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 42,
+            "name": "LCD",
+            "sort-name": "LCD",
+            "country": "DE",
+            "area": {
+                "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "Germany",
+                "sort-name": "Germany",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "begin-area": {
+                "id": "7098c797-66e5-4064-a0e5-ebbfef40c1e7",
+                "type": "Municipality",
+                "type-id": "17246454-5ac4-36a1-b81a-4753eb2dab20",
+                "name": "Altlu\u00dfheim",
+                "sort-name": "Altlu\u00dfheim",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "German Electro Band",
+            "life-span": {
+                "begin": "1990",
+                "end": "1996-03-17",
+                "ended": true
+            },
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "synth-pop"
+                },
+                {
+                    "count": 1,
+                    "name": "electro-industrial"
+                }
             ]
         },
         {
-            "title": "The Bends",
-            "first-release-date": "1994-11-29",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [],
-            "id": "b8048f24-c026-3398-b23a-b5e50716cbc7",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "secondary-type-ids": []
+            "id": "847cb16e-ac80-4dd7-8c9f-834270527d4a",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 42,
+            "name": "LCD",
+            "sort-name": "LCD",
+            "country": "AR",
+            "area": {
+                "id": "0df04709-c7d8-3b55-a6ea-f3e5069a947b",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "Argentina",
+                "sort-name": "Argentina",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "begin-area": {
+                "id": "7e3b8fb8-555b-40c9-a01c-04486089f626",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Concordia",
+                "sort-name": "Concordia",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "end-area": {
+                "id": "7e3b8fb8-555b-40c9-a01c-04486089f626",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Concordia",
+                "sort-name": "Concordia",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "La Cola del Diablo, Argentinean alternative metal band",
+            "life-span": {
+                "end": "2016",
+                "ended": true
+            },
+            "aliases": [
+                {
+                    "sort-name": "Cola del Diablo, La",
+                    "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+                    "name": "La Cola del Diablo",
+                    "locale": "es",
+                    "type": "Artist name",
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                }
+            ],
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "alternative metal"
+                },
+                {
+                    "count": 1,
+                    "name": "metal"
+                },
+                {
+                    "count": 1,
+                    "name": "hardcore punk"
+                },
+                {
+                    "count": 1,
+                    "name": "punk"
+                },
+                {
+                    "count": 1,
+                    "name": "alternative rock"
+                },
+                {
+                    "count": 1,
+                    "name": "rock"
+                },
+                {
+                    "count": 1,
+                    "name": "latin rock"
+                }
+            ]
         },
         {
-            "title": "1997\u201007\u201004: Eurock\u00e9ennes Festival, Belfort, France",
-            "first-release-date": "2020-07-02",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [
-                "Live"
-            ],
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
-            ],
-            "disambiguation": "",
-            "id": "b9e65b67-32e2-45ac-9e6b-cad36c248c14",
-            "primary-type": "Album"
+            "id": "a9eb534f-7552-4a03-8b5e-ac77f4127f87",
+            "score": 42,
+            "name": "LCD",
+            "sort-name": "LCD",
+            "disambiguation": "on Cleopatra compilation",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "first-release-date": "2016-05-08",
-            "title": "A Moon Shaped Pool",
-            "secondary-type-ids": [],
-            "primary-type": "Album",
-            "disambiguation": "",
-            "id": "bbce0087-d386-4246-a51d-dbcdfdbe8fb2",
-            "secondary-types": []
+            "id": "2efdff6b-68f3-4b9f-a342-78cef510a462",
+            "score": 37,
+            "name": "LCD Noir",
+            "sort-name": "LCD Noir",
+            "area": {
+                "id": "dcdf2469-1d20-4378-a2a2-f5f462fcc873",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Manila",
+                "sort-name": "Manila",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "lo-fi hip hop",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "first-release-date": "2001-05-30",
-            "title": "Amnesiac",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [],
-            "primary-type": "Album",
-            "disambiguation": "",
-            "id": "bca9280e-28b4-327f-8fe0-fd918579e486",
-            "secondary-type-ids": []
+            "id": "913d9f21-697b-45df-b1b3-5d05406352fc",
+            "score": 37,
+            "name": "LCD Influence",
+            "sort-name": "LCD Influence",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "secondary-type-ids": [],
-            "id": "cd76f76b-ff15-3784-a71d-4da3078a6851",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "secondary-types": [],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "Pablo Honey",
-            "first-release-date": "1993-02-22"
+            "id": "ad6684d4-e743-4b63-8ab7-63b7718c6219",
+            "score": 37,
+            "name": "Psychic LCD",
+            "sort-name": "Psychic LCD",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
-            ],
-            "primary-type": "Album",
-            "id": "d2f48ef0-9a77-42bc-95af-89dd0c8452b4",
-            "disambiguation": "",
-            "secondary-types": [
-                "Live"
-            ],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "first-release-date": "2008-06-24",
-            "title": "In Rainbows: From the Basement"
+            "id": "4596b914-763c-41b6-a76d-bb1674613423",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 37,
+            "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+            "name": "Warm LCD",
+            "sort-name": "Warm LCD",
+            "gender": "male",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "secondary-types": [
-                "Compilation"
-            ],
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
-            ],
-            "id": "d8dd81ab-d840-4663-8da3-d8c27c2eaf91",
-            "disambiguation": "",
-            "primary-type": "Album",
-            "title": "Radiohead Box",
-            "first-release-date": "2008-01-01",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+            "id": "2aa05c37-7e0f-4732-8cb2-5379caee2e20",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 36,
+            "name": "LCD-J",
+            "sort-name": "LCD-J",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "disambiguation": "",
-            "id": "e404b349-7cef-398f-ac5e-ce06737341d1",
-            "primary-type": "Album",
-            "secondary-type-ids": [
-                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
-            ],
-            "secondary-types": [
-                "Live"
-            ],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "title": "I Might Be Wrong: Live Recordings",
-            "first-release-date": "2001-11-07"
+            "id": "bd233b8f-d019-4771-bd91-01fd638fe771",
+            "score": 36,
+            "name": "LCD R",
+            "sort-name": "LCD R",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "primary-type": "Album",
-            "id": "e75c0549-ad55-39e3-8025-c72c5d4a3c5d",
-            "disambiguation": "",
-            "secondary-type-ids": [],
-            "secondary-types": [],
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "first-release-date": "2000-08-03",
-            "title": "Kid A"
+            "id": "7906b5bb-15f1-42f2-aaa2-f8c36a5f5de7",
+            "score": 36,
+            "name": "El LCD",
+            "sort-name": "El LCD",
+            "life-span": {
+                "ended": null
+            }
         },
         {
-            "first-release-date": "2011-09-21",
-            "title": "TKOL RMX 1 2 3 4 5 6 7",
-            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
-            "secondary-types": [
-                "Compilation",
-                "Remix"
+            "id": "44721796-929a-444d-8c8c-4f8c3afee868",
+            "score": 36,
+            "name": "L.C.D RIGHT",
+            "sort-name": "L.C.D RIGHT",
+            "life-span": {
+                "ended": null
+            }
+        },
+        {
+            "id": "8d866f7d-835a-4fd9-8d80-a299b601a73d",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 36,
+            "name": "Bohun LCD",
+            "sort-name": "Bohun LCD",
+            "country": "PL",
+            "area": {
+                "id": "dd7f80c8-f017-3d01-8608-2a8c9c32b954",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "Poland",
+                "sort-name": "Poland",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "life-span": {
+                "ended": null
+            }
+        },
+        {
+            "id": "3f6423de-41b9-4144-bbfc-411cefaefe90",
+            "score": 36,
+            "name": "LCD ci",
+            "sort-name": "LCD ci",
+            "life-span": {
+                "ended": null
+            }
+        },
+        {
+            "id": "d95af426-8471-49e4-97de-87a23c1b88d7",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 35,
+            "name": "Djuma Soundsystem",
+            "sort-name": "Djuma Soundsystem",
+            "area": {
+                "id": "e0e3c82a-aea8-48d3-beda-9e587db0b969",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Copenhagen",
+                "sort-name": "Copenhagen",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "isnis": [
+                "0000000470256773"
             ],
-            "secondary-type-ids": [
-                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
-                "0c60f497-ff81-3818-befd-abfc84a4858b"
+            "life-span": {
+                "ended": null
+            },
+            "aliases": [
+                {
+                    "sort-name": "DJuma Sound System",
+                    "name": "DJuma Sound System",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                }
             ],
-            "primary-type": "Album",
-            "disambiguation": "",
-            "id": "f1b5c8a1-a597-40c5-b244-f3c0f34f83ee"
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "electronic"
+                }
+            ]
+        },
+        {
+            "id": "28a53ed2-8e95-4761-8cf3-387aff955c7c",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "score": 34,
+            "name": "2020 Soundsystem",
+            "sort-name": "2020 Soundsystem",
+            "country": "GB",
+            "area": {
+                "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+                "type": "Country",
+                "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+                "name": "United Kingdom",
+                "sort-name": "United Kingdom",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "begin-area": {
+                "id": "116e3eb1-2b14-42c9-91a1-7a2510dcc4b3",
+                "type": "City",
+                "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+                "name": "Leeds",
+                "sort-name": "Leeds",
+                "life-span": {
+                    "ended": null
+                }
+            },
+            "disambiguation": "Indie electronic band",
+            "life-span": {
+                "begin": "2003-02-26",
+                "end": "2013-05-10",
+                "ended": true
+            },
+            "aliases": [
+                {
+                    "sort-name": "20:20 Soundsystem",
+                    "name": "20:20 Soundsystem",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                },
+                {
+                    "sort-name": "2020 Sound System",
+                    "name": "2020 Sound System",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                },
+                {
+                    "sort-name": "2020soundsystem",
+                    "name": "2020soundsystem",
+                    "locale": null,
+                    "type": null,
+                    "primary": null,
+                    "begin-date": null,
+                    "end-date": null
+                }
+            ],
+            "tags": [
+                {
+                    "count": 1,
+                    "name": "dance and electronica"
+                }
+            ]
+        },
+        {
+            "id": "61fdf589-2bc3-4506-9e63-ff4b0109e209",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 34,
+            "name": "Alessandro Grespan",
+            "sort-name": "Grespan, Alessandro",
+            "disambiguation": "Creator of the Miles Davis / LCD Soundsystem YouTube mashup",
+            "life-span": {
+                "ended": null
+            }
+        },
+        {
+            "id": "3a19db61-21b4-48ff-bb51-fec3d935da90",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "score": 34,
+            "name": "Fiesta Soundsystem",
+            "sort-name": "Fiesta Soundsystem",
+            "life-span": {
+                "ended": null
+            }
         }
     ]
 }

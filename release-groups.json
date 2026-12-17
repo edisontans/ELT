@@ -1,0 +1,158 @@
+{
+    "release-group-offset": 0,
+    "release-groups": [
+        {
+            "primary-type": "Album",
+            "first-release-date": "2005-01-19",
+            "id": "0276770a-5f4b-3b0a-936c-69e295f3c5b9",
+            "disambiguation": "",
+            "title": "LCD Soundsystem",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-type-ids": [],
+            "secondary-types": []
+        },
+        {
+            "primary-type": "Album",
+            "first-release-date": "2010-11-05",
+            "disambiguation": "",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "title": "London Sessions",
+            "secondary-types": [
+                "Live"
+            ],
+            "id": "2f0702fe-d9d7-4388-9199-f6f831632076"
+        },
+        {
+            "primary-type": "Album",
+            "first-release-date": "2010-11-10",
+            "id": "5007e326-6693-4a90-aa3f-75f464a9f77d",
+            "title": "Live at Alexandra Palace: 10-11-2010",
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-types": [
+                "Live"
+            ],
+            "disambiguation": ""
+        },
+        {
+            "primary-type": "Album",
+            "first-release-date": "2007-03-07",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Sound of Silver",
+            "secondary-type-ids": [],
+            "secondary-types": [],
+            "disambiguation": "",
+            "id": "5cbcdd9f-4b7d-3b3c-b9f2-6b0e75971157"
+        },
+        {
+            "disambiguation": "",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Introns",
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ],
+            "secondary-types": [
+                "Compilation"
+            ],
+            "id": "687a35c2-f83a-3456-9cce-7d13d168104c",
+            "first-release-date": "2006-03-10",
+            "primary-type": "Album"
+        },
+        {
+            "first-release-date": "2012-09",
+            "primary-type": "Album",
+            "id": "69f110f4-5983-4153-b8ad-97c9f3d2564b",
+            "secondary-types": [
+                "Live"
+            ],
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "title": "Shut Up and Play the Hits",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "disambiguation": ""
+        },
+        {
+            "first-release-date": "2011-04-02",
+            "primary-type": "Album",
+            "id": "85d6c787-d543-4750-9c20-543a55218214",
+            "title": "The Long Goodbye: LCD Soundsystem Live at Madison Square Garden",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "secondary-types": [
+                "Live"
+            ],
+            "disambiguation": ""
+        },
+        {
+            "secondary-type-ids": [],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "This Is Happening",
+            "secondary-types": [],
+            "disambiguation": "",
+            "id": "8898e5eb-48aa-4eea-8569-d3a2e9adaf02",
+            "primary-type": "Album",
+            "first-release-date": "2010-05-12"
+        },
+        {
+            "primary-type": "Album",
+            "first-release-date": "2005-05-17",
+            "id": "a5ca2dd3-82b6-3f79-8d87-087a67b35b2d",
+            "disambiguation": "",
+            "secondary-types": [
+                "Compilation"
+            ],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "title": "Def Beat Remixes, Volume 2",
+            "secondary-type-ids": [
+                "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+            ]
+        },
+        {
+            "primary-type": "Album",
+            "first-release-date": "2017-09-01",
+            "id": "bfedb7ca-9067-4cdb-8921-1f0cd920f2e9",
+            "secondary-types": [],
+            "title": "American Dream",
+            "secondary-type-ids": [],
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "disambiguation": ""
+        },
+        {
+            "disambiguation": "",
+            "secondary-types": [
+                "Remix"
+            ],
+            "title": "Sounds Like Silver",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-type-ids": [
+                "0c60f497-ff81-3818-befd-abfc84a4858b"
+            ],
+            "id": "c5776603-5432-335e-b390-c86cc685ff52",
+            "first-release-date": "",
+            "primary-type": "Album"
+        },
+        {
+            "id": "deada5ea-efcf-49df-9370-cd0d9c3d65aa",
+            "secondary-types": [
+                "Live"
+            ],
+            "title": "Electric Lady Sessions",
+            "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+            "secondary-type-ids": [
+                "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+            ],
+            "disambiguation": "",
+            "first-release-date": "2019-02-08",
+            "primary-type": "Album"
+        }
+    ],
+    "release-group-count": 12
+}
