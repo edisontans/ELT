@@ -8,13 +8,12 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-# my contact in a hidden file
-contact = os.getenv("MUSICBRAINZ_CONTACT") 
+from extract_helper import api_call
 
-# starting api
-url = "https://musicbrainz.org/ws/2/artist"
+contact = os.getenv("MUSICBRAINZ_CONTACT") # my contact in a hidden file
 
-# info im giving to the api
+url = "https://musicbrainz.org/ws/2/artist" # starting api url
+
 headers = {
     "User-Agent": f"ELT_Project/1.0.0 ({contact})"
 }
@@ -30,84 +29,47 @@ params = {
     # offset?
 }
 
-# a counter for number of tries to api call + delay between those calls
-attempts = 0
-delay = 1
+# helper function i made for API call
+data = api_call(url, headers, params).json()
 
-while True: 
-    try:
-        time.sleep(delay)
-        response = requests.get(
-            url,
-            headers=headers,
-            params=params
-        )
-        response.raise_for_status()
-        break
-
-    except requests.RequestException as error:
-        attempts += 1
-        delay = 2 ** attempts
-        print("HTTP Error! Retrying " + str(attempts) + "/3...")
-        if (attempts == 3):
-            raise
-        
-data = response.json()
-
+# dumps json file
 with open("artists.json", "w") as file:
     json.dump(data, file, indent=4)
 
+
 artists = data.get("artists", [])
-
-artist_id = artists[0].get("id")
-
+print(artists[0].keys())
 if len(artists) == 0:
     sys.exit("No Artist Found")
 else:
     print("Artist Found!")
+artist_id = artists[0].get("id")
+
 
 url = "https://musicbrainz.org/ws/2/release-group"
 
+# redefinition of params for 2nd api call
 params = {
     "artist": artist_id,
-    "fmt": "json",
-    "type": "album"
+    "fmt": "json"
 }
 
-attempts = 0
-delay = 1
-
-while True: 
-    try:
-        time.sleep(delay)
-        response = requests.get(
-            url,
-            headers=headers,
-            params=params
-        )
-        response.raise_for_status()
-        break
-
-    except requests.RequestException as error:
-        attempts += 1
-        delay = 2 ** attempts
-        print("HTTP Error! Retrying " + str(attempts) + "/3...")
-        if (attempts == 3):
-            raise
-
-data = response.json()
+data = api_call(url, headers, params).json()
 
 with open("release-groups.json", "w") as file:
     json.dump(data, file, indent=4)
 
 release_groups = data.get("release-groups", [])
-albums_id = []
+
+
+albums_ids = []
 
 for release_group in release_groups:
-    if (len(release_group.get("secondary-types")) == 0):
+    if (len(release_group.get("secondary-types")) == 0 and release_group.get("primary-type") == "Album"):
      print(release_group.get("title"))
-     albums_id.append(release_group.get("id"))
+     albums_ids.append(release_group.get("id"))
 
-print(albums_id)
+print(albums_ids)
 
+# for albums_id in albums_ids:
 

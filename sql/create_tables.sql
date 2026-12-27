@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS raw_artists (
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    artist_query VARCHAR(100) NOT NULL,
+    json_full JSONB NOT NULL,
+    load_date TIMESTAMPTZ DEFAULT now() NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS raw_release_groups (
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    artist_id_query VARCHAR(100),
+    json_full JSONB,
+    load_date TIMESTAMPTZ DEFAULT now() 
+);
